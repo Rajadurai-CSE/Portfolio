@@ -10,7 +10,7 @@
       color: #1e293b;
       line-height: 1.7;
       min-height: 100vh;
-      font-size: clamp(16px, 1.2vw, 20px);
+      font-size: clamp(16px, 1.2vw, 18px);
     }
 
     /* Navigation */
@@ -116,7 +116,7 @@
     }
 
     header .tagline {
-      font-size: clamp(1.2rem, 2.5vw, 1.8rem);
+      font-size: clamp(1.2rem, 2.5vw, 1.4rem);
       margin-bottom: 2rem;
       opacity: 0.95;
       font-weight: 300;
@@ -216,7 +216,7 @@
     .about-content {
       max-width: 800px;
       margin: 0 auto;
-      font-size: clamp(1.1rem, 1.5vw, 1.4rem);
+      font-size: clamp(1.1rem, 1.5vw, 1.2rem);
       color: #475569;
       text-align:  justify;
       text-align-last: center;
@@ -254,7 +254,7 @@
       color: #64748b;
       line-height: 1.9;
  
-      font-size: clamp(15px, 1.2vw, 19px);
+      font-size: clamp(15px, 1.2vw, 17px);
     }
 
     /* Projects Section */
@@ -304,7 +304,7 @@
       padding-left: 1.5rem;
       position: relative;
       color: #475569;
-      font-size: clamp(15px, 1.2vw, 19px);
+      font-size: clamp(15px, 1.2vw, 17px);
        text-align: justify;
       line-height: 1.7;
     }
