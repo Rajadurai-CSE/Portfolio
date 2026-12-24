@@ -1,203 +1,304 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Rajadurai S | Data Scientist Portfolio</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rajadurai S — Data &amp; Software</title>
+  <meta name="description" content="Rajadurai S, based in Chennai. Explore my projects in customer analytics, retail forecasting and machine learning, and my software work at Tata Consultancy Services.">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
 
-  <!-- Navigation -->
-  <nav>
-    <div class="container">
-      <div class="logo">Rajadurai S</div>
-      <div class="menu-toggle" id="menuToggle">
-        <span></span>
-        <span></span>
-        <span></span>
-      </div>
-      <ul id="navMenu">
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#education">Education</a></li>
-        <li><a href="#activities">Activities</a></li>
-      </ul>
-    </div>
-  </nav>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" class="symbols" aria-hidden="true">
+    <symbol id="external" viewBox="0 0 24 24">
+      <path d="M5 19 19 5M6 5h13v13"/>
+    </symbol>
+    <symbol id="download" viewBox="0 0 24 24">
+      <path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 20 19v-4"/>
+    </symbol>
+    <symbol id="mail" viewBox="0 0 24 24">
+      <rect x="2" y="4.5" width="20" height="15" rx="2"/>
+      <path d="m3 6 9 7 9-7"/>
+    </symbol>
+    <symbol id="github" viewBox="0 0 24 24" fill="currentColor" stroke="none">
+      <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+    </symbol>
+    <symbol id="linkedin" viewBox="0 0 24 24" fill="currentColor" stroke="none">
+      <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+    </symbol>
+  </svg>
 
-  <!-- Hero Section -->
-  <header>
-    <div class="hero-content">
-      <h1>Rajadurai S</h1>
-      <p class="tagline">Aspiring Data Scientist | Machine Learning Engineer</p>
-      <div class="contact-links">
-        <a href="mailto:rajadurai3491@gmail.com">✉ Email Me</a>
-        <a href="tel:+918825652165">📞 +91 8825652165</a>
-      </div>
-      <div class="social-links">
-        <a href="https://github.com/Rajadurai-CSE" target="_blank" title="GitHub">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
-            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
-          </svg>
-        </a>
-        <a href="https://linkedin.com/in/rajadurai-2004cse" target="_blank" title="LinkedIn">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
-            <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
-          </svg>
-        </a>
-      </div>
-    </div>
+  <header class="wrap">
+    <nav aria-label="Main">
+      <a class="monogram" href="#top" aria-label="Rajadurai S, home">RS<span>.</span></a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#about">About</a>
+      <a class="resume" href="assets/Rajadurai-S-Resume.pdf" download="Rajadurai-S-ML-Engineer.pdf" aria-label="Download ML Engineer résumé (PDF)">
+        Resume <svg class="icon" aria-hidden="true"><use href="#download"/></svg>
+      </a>
+    </nav>
   </header>
 
-  <!-- Main Content -->
-  <main>
-    <!-- About Section -->
-    <section id="about">
-      <h2 class="section-title">About Me</h2>
-      <div class="about-content">
-        <p>I'm a Data Scientist with strong foundations in statistical analysis, machine learning and deep learning. Passionate about solving real-world business challenges using data-driven approaches and communicating insights effectively to drive impactful decisions.</p>
+  <main class="wrap" id="main">
+    <div class="intro">
+      <div class="bio">
+        <p class="location">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20 10c0 5.4-8 12-8 12s-8-6.6-8-12a8 8 0 1 1 16 0Z"/>
+            <circle cx="12" cy="10" r="2.8"/>
+          </svg>
+          Chennai, India
+        </p>
+        <h1>Rajadurai S<span>.</span></h1>
+        <p class="summary">I build software at <a href="#experience">TCS</a>. Outside work, I use data to understand customer feedback, forecast demand and test how well AI assistants answer questions.</p>
+        <div class="socials">
+          <a href="mailto:rajadurai3491@gmail.com">
+            <svg class="icon" aria-hidden="true"><use href="#mail"/></svg> Email
+          </a>
+          <a href="https://github.com/Rajadurai-CSE">
+            <svg class="icon" aria-hidden="true"><use href="#github"/></svg> GitHub
+          </a>
+          <a href="https://www.linkedin.com/in/rajadurai-2004cse/">
+            <svg class="icon" aria-hidden="true"><use href="#linkedin"/></svg> LinkedIn
+          </a>
+        </div>
+      </div>
+      <img class="shore" src="assets/chennai.webp" width="1456" height="728" fetchpriority="high"
+           alt="An ink sketch of Chennai’s Marina Beach, with the striped lighthouse and an orange sun.">
+    </div>
+
+    <section id="projects" aria-labelledby="projects-title">
+      <div class="section-head">
+        <h2 id="projects-title">Selected projects</h2>
+        <div class="views" role="group" aria-label="Project layout">
+          <label title="Grid view">
+            <input type="radio" name="layout" value="grid" aria-label="Grid view" checked>
+            <svg class="icon" viewBox="0 0 20 20" aria-hidden="true">
+              <rect x="2" y="2" width="6" height="6" rx="1"/>
+              <rect x="12" y="2" width="6" height="6" rx="1"/>
+              <rect x="2" y="12" width="6" height="6" rx="1"/>
+              <rect x="12" y="12" width="6" height="6" rx="1"/>
+            </svg>
+          </label>
+          <label title="List view">
+            <input type="radio" name="layout" value="list" aria-label="List view">
+            <svg class="icon" viewBox="0 0 20 20" aria-hidden="true">
+              <path d="M2 4h.5M6 4h12M2 10h.5M6 10h12M2 16h.5M6 16h12"/>
+            </svg>
+          </label>
+        </div>
+      </div>
+
+      <div class="projects">
+        <article aria-labelledby="scooter-title">
+          <div class="cover">
+            <img src="assets/scooter.webp" width="1200" height="523" alt="">
+          </div>
+          <h3 id="scooter-title">EV scooter review dashboard</h3>
+          <p>I turned 1,800+ rider reviews into a dashboard that helps EV brands compare five models and decide which complaints to tackle first.</p>
+          <div class="links">
+            <button class="overview" type="button" aria-haspopup="dialog" aria-controls="project-dialog" aria-label="Overview of EV scooter review dashboard" hidden>
+              Overview
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg>
+            </button>
+            <a href="https://github.com/Rajadurai-CSE/ev-scooter-sentiment-analysis" aria-label="EV scooter review dashboard on GitHub">
+              GitHub <svg class="icon" aria-hidden="true"><use href="#external"/></svg>
+            </a>
+            <a class="live" href="https://indian-ev-scooter-dashboard.duckdns.org/">
+              Live dashboard <svg class="icon" aria-hidden="true"><use href="#external"/></svg>
+            </a>
+          </div>
+          <template>
+            <h3>What I built</h3>
+            <p>I automated review collection from BikeWale, BikeDekho and 91Wheels. RoBERTa classifies sentiment and BERTopic groups similar complaints. In the dashboard, teams can compare brands, filter by source and read a summary of each issue.</p>
+            <h3>Impact</h3>
+            <p>After-sales service and cost accounted for <strong>45% of negative feedback</strong>, ahead of product quality (35%) and range anxiety (20%). The breakdown gives brands a reason to investigate service gaps first.</p>
+            <h3>Tech stack</h3>
+            <ul class="stack" aria-label="Tech stack">
+              <li><img src="assets/tech/python.svg" alt="" width="24" height="24">Python</li>
+              <li><img src="assets/tech/huggingface.svg" alt="" width="24" height="24">Hugging Face</li>
+              <li><img src="assets/tech/streamlit.svg" alt="" width="24" height="24">Streamlit</li>
+              <li><img src="assets/tech/plotly.svg" alt="" width="24" height="24">Plotly</li>
+              <li><img src="assets/tech/githubactions.svg" alt="" width="24" height="24">GitHub Actions</li>
+              <li><img src="assets/tech/amazonwebservices.svg" alt="" width="24" height="24">AWS</li>
+            </ul>
+          </template>
+        </article>
+
+        <article aria-labelledby="forecast-title">
+          <div class="cover">
+            <img src="assets/forecast.webp" width="1200" height="522" alt="">
+          </div>
+          <h3 id="forecast-title">Retail demand forecasting</h3>
+          <p>I built a forecasting pipeline to help grocers plan fresh food orders. Accounting for sales lost during stockouts cut forecast error by 2.5%.</p>
+          <div class="links">
+            <button class="overview" type="button" aria-haspopup="dialog" aria-controls="project-dialog" aria-label="Overview of Retail demand forecasting" hidden>
+              Overview
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg>
+            </button>
+            <a href="https://github.com/Rajadurai-CSE/FreshRetailNet-50k-Forecast" aria-label="Retail demand forecasting on GitHub">
+              GitHub <svg class="icon" aria-hidden="true"><use href="#external"/></svg>
+            </a>
+          </div>
+          <template>
+            <h3>What I built</h3>
+            <p>Sales records miss demand once a shelf is empty. I estimated those lost sales and used them to forecast demand for each product and store. I compared models including Prophet, XGBoost and TimesNet on data from 898 stores across 18 cities.</p>
+            <h3>Impact</h3>
+            <p>On FreshRetailNet-50K, the pipeline <strong>cut demand underestimation by 5%</strong> and forecast error by 2.5%. This helps planners avoid ordering too little simply because an item sold out early.</p>
+            <h3>Tech stack</h3>
+            <ul class="stack" aria-label="Tech stack">
+              <li><img src="assets/tech/python.svg" alt="" width="24" height="24">Python</li>
+              <li><img src="assets/tech/pandas.svg" alt="" width="24" height="24">pandas</li>
+              <li><img src="assets/tech/numpy.svg" alt="" width="24" height="24">NumPy</li>
+              <li><img src="assets/tech/scikitlearn.svg" alt="" width="24" height="24">scikit-learn</li>
+              <li><img src="assets/tech/pytorch.svg" alt="" width="24" height="24">PyTorch</li>
+              <li><img src="assets/tech/streamlit.svg" alt="" width="24" height="24">Streamlit</li>
+            </ul>
+          </template>
+        </article>
+
+        <article aria-labelledby="support-title">
+          <div class="cover">
+            <img src="assets/support.webp" width="1200" height="522" alt="" loading="lazy">
+          </div>
+          <h3 id="support-title">E-commerce support assistant</h3>
+          <p>I built a chat assistant so shoppers can track orders and check return policies immediately. It passes complex cases to a support agent.</p>
+          <div class="links">
+            <button class="overview" type="button" aria-haspopup="dialog" aria-controls="project-dialog" aria-label="Overview of E-commerce support assistant" hidden>
+              Overview
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg>
+            </button>
+            <a href="https://github.com/Rajadurai-CSE/E-Commerce-Support-Assistant" aria-label="E-commerce support assistant on GitHub">
+              GitHub <svg class="icon" aria-hidden="true"><use href="#external"/></svg>
+            </a>
+          </div>
+          <template>
+            <h3>What I built</h3>
+            <p>I connected order tracking and support tickets to a chat assistant that cites the store’s policies. It combines keyword and semantic search, ranks the best passages and lets shoppers hand a conversation to a human agent.</p>
+            <h3>Impact</h3>
+            <p>Across 183 test questions, the assistant found a relevant policy in its first three results <strong>97.3% of the time</strong>, up from 94% before reranking. Shoppers can check the cited policy before starting a return or requesting a refund.</p>
+            <h3>Tech stack</h3>
+            <ul class="stack" aria-label="Tech stack">
+              <li><img src="assets/tech/python.svg" alt="" width="24" height="24">Python</li>
+              <li><img src="assets/tech/langgraph.svg" alt="" width="24" height="24">LangGraph</li>
+              <li><img src="assets/tech/langchain.svg" alt="" width="24" height="24">LangChain</li>
+              <li><img src="assets/tech/huggingface.svg" alt="" width="24" height="24">Hugging Face</li>
+              <li><img src="assets/tech/fastapi.svg" alt="" width="24" height="24">FastAPI</li>
+              <li><img src="assets/tech/postgresql.svg" alt="" width="24" height="24">PostgreSQL</li>
+            </ul>
+          </template>
+        </article>
+
+        <article aria-labelledby="housing-title">
+          <div class="cover">
+            <img src="assets/housing.webp" width="1200" height="522" alt="" loading="lazy">
+          </div>
+          <h3 id="housing-title">Chennai home price estimator</h3>
+          <p>My pricing model gives buyers a benchmark for evaluating asking prices. It performed best on Chennai homes between ₹50 lakh and ₹2 crore.</p>
+          <div class="links">
+            <button class="overview" type="button" aria-haspopup="dialog" aria-controls="project-dialog" aria-label="Overview of Chennai home price estimator" hidden>
+              Overview
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg>
+            </button>
+            <a href="https://github.com/Rajadurai-CSE/Chennai_House_Price_Prediction" aria-label="Chennai home price estimator on GitHub">
+              GitHub <svg class="icon" aria-hidden="true"><use href="#external"/></svg>
+            </a>
+          </div>
+          <template>
+            <h3>What I built</h3>
+            <p>I used SQL and Python to study how location, size, age and amenities affect home prices. I compared four regression models, tuned XGBoost and checked its predictions across price ranges from ₹20 lakh to ₹3 crore.</p>
+            <h3>Impact</h3>
+            <p>The model’s mean absolute percentage error was <strong>7.21%</strong>. For homes below ₹50 lakh, it underestimated prices by ₹7.3 lakh on average. Buyers in that range should check comparable sales before relying on the estimate.</p>
+            <h3>Tech stack</h3>
+            <ul class="stack" aria-label="Tech stack">
+              <li><img src="assets/tech/python.svg" alt="" width="24" height="24">Python</li>
+              <li><img src="assets/tech/pandas.svg" alt="" width="24" height="24">pandas</li>
+              <li><img src="assets/tech/numpy.svg" alt="" width="24" height="24">NumPy</li>
+              <li><img src="assets/tech/scikitlearn.svg" alt="" width="24" height="24">scikit-learn</li>
+              <li><img src="assets/tech/matplotlib.svg" alt="" width="24" height="24">Matplotlib</li>
+              <li><img src="assets/tech/seaborn.png" alt="" width="24" height="24">Seaborn</li>
+            </ul>
+          </template>
+        </article>
       </div>
     </section>
 
-    <!-- Skills Section -->
-    <section id="skills">
-      <h2 class="section-title">Skills</h2>
-      <div class="skills-grid">
-        <div class="skill-card">
-          <h3>🛠 Tools & Technologies</h3>
-          <p>Python, SQL, Git, Flask, Scikit-Learn, TensorFlow, Pandas, NumPy, Matplotlib, Seaborn</p>
+    <section class="details" id="experience">
+      <h2>Experience</h2>
+      <div>
+        <div class="job">
+          <h3>Tata Consultancy Services</h3>
+          <p><time datetime="2025-11">Nov 2025</time> – Present</p>
         </div>
-        <div class="skill-card">
-          <h3>📊 Core Competencies</h3>
-          <p>Predictive Modelling, Demand Forecasting, Statistical Analysis, Feature Engineering, Model Optimization</p>
-        </div>
-        <div class="skill-card">
-          <h3>🤖 Machine Learning</h3>
-          <p>Regression, Classification, NLP, Sentiment Analysis, Topic Modelling, Ensemble Methods</p>
-        </div>
-        <div class="skill-card">
-          <h3>💼 Business Analytics</h3>
-          <p>Prescriptive Analytics, Customer Segmentation, Market Intelligence, Data Visualization, Stakeholder Communication</p>
-        </div>
+        <p class="role">Full-Stack Developer</p>
+        <p>I develop and maintain an insurance application at TCS. My work spans the Angular interface, Spring Boot services and the MySQL database.</p>
+        <ul class="work">
+          <li>I’ve delivered <strong>15+ features</strong>, including five major enhancements that required substantial changes to existing workflows.</li>
+          <li>I work with business teams and end users to understand where the application falls short, then coordinate changes across the interface, services and database.</li>
+          <li>I trace recurring production issues to their root causes and fix the underlying defects to reduce repeat support tickets.</li>
+        </ul>
+        <ul class="stack" aria-label="Tech stack">
+          <li><img src="assets/tech/spring.svg" alt="" width="24" height="24">Spring Boot</li>
+          <li><img src="assets/tech/angular.svg" alt="" width="24" height="24">Angular</li>
+          <li><img src="assets/tech/mysql.svg" alt="" width="24" height="24">MySQL</li>
+        </ul>
       </div>
     </section>
 
-    <!-- Projects Section -->
-    <section id="projects">
-      <h2 class="section-title">Featured Projects</h2>
-      <div class="projects-grid">
-        
-        <div class="project-card">
-          <h3>Data-Driven Housing Price Estimation – Chennai</h3>
-          <p class="project-tags">Predictive Modelling • Exploratory Data Analysis • Feature Engineering</p>
-          <ul>
-            <li>Developed ensemble regression model (XGBoost) achieving <strong>0.954 R²</strong> and <strong>7.21% MAPE</strong> with ₹8L average error for Chennai housing prices (₹20L-₹3Cr range).</li>
-            <li>Engineered comprehensive preprocessing pipeline with outlier removal, data smoothing, and custom transformations, improving baseline performance by <strong>7%</strong> (R² 0.89 → 0.954).</li>
-            <li>Conducted EDA using Python visualization libraries to identify critical price drivers including location, square footage, amenities, and property age.</li>
-            <li>Performed segmented accuracy analysis across 4 price brackets, revealing optimal performance for mid-range properties (₹50L-₹2Cr) and systematic bias in budget segment.</li>
-          </ul>
-          <a href="https://github.com/Rajadurai-CSE/Chennai_House_Price_Prediction" class="project-link">View Project →</a>
+    <section class="details" id="about">
+      <h2>About me</h2>
+      <div>
+        <p>I’m a developer based in Chennai. I like figuring out what’s missing from a dataset. If a shop sells its last carton of milk by breakfast, how much more would it have sold by closing time? That’s the question behind my retail forecasting project.</p>
+        <p>I also enjoy the software side of working with data. For my scooter dashboard, I wrote the scrapers, checked incoming reviews for changes in rating patterns and automated updates on AWS so readers could explore new feedback as it came in.</p>
+        <p id="activities">In college, I ran workshops and gave talks on data science and machine learning. As an IEEE member, I created and voiced tech content for our Instagram page. I also competed in hackathons and won a few prizes. Away from the keyboard, I follow cricket and the UFC.</p>
+        <div id="education">
+          <h3>Education</h3>
+          <p><strong>B.E. in Computer Science</strong> &middot; 2021–2025</p>
+          <p>Sri Sai Ram Institute of Technology, Chennai &middot; CGPA 8.09/10</p>
         </div>
-
-        <div class="project-card">
-          <h3>Stockout-Aware Demand Forecasting</h3>
-          <p class="project-tags">Latent Demand Recovery • Statistical Modelling • Time Series Analysis</p>
-          <ul>
-            <li>Implemented research-backed two-stage forecasting pipeline on FreshRetailNet-50K dataset (898 stores, 18 cities) that reduces systematic demand underestimation from <strong>7.37% to near-zero.</strong></li>
-            <li>Engineered latent demand recovery module using statistical censoring techniques to reconstruct true demand patterns from stockout-affected sales data.</li>
-            <li>Improved forecast accuracy by <strong>2.73%</strong> through integration of recovered demand signals, enabling data-driven replenishment strategies.</li>
-            <li>Delivered actionable insights for inventory planning by quantifying hidden demand during stockouts, minimizing waste for perishable goods.</li>
-          </ul>
-          <a href="https://github.com/Rajadurai-CSE/FreshRetailNet-50k-Forecast" class="project-link">View Project →</a>
-        </div>
-
-        <div class="project-card">
-          <h3>Electric Scooter Market Intelligence & Customer Segmentation</h3>
-          <p class="project-tags">NLP • Sentiment Analysis • Web Scraping • Customer Analytics</p>
-          <ul>
-            <li>Analyzed 500+ customer reviews across top Indian electric scooter brands using NLP techniques to extract insights on performance, battery reliability, and service satisfaction.</li>
-            <li>Applied c-TF-IDF for keyword extraction and topic modeling, identifying <strong>8 recurring themes</strong> including charging concerns, range anxiety, and after-sales service gaps.</li>
-            <li>Performed sentiment analysis and customer segmentation via clustering algorithms to group reviewers by satisfaction level,
-pain points, and feature preferences.</li>
-            <li>Delivered strategic recommendations for manufacturers targeting each customer segment, highlighting quick-win improvements and long-term opportunities.</li>
-          </ul>
-          <a href="https://github.com/Rajadurai-CSE/Indian-Market-Electric-Scooters-Sentiment-Analysis" class="project-link">View Project →</a>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- Education Section -->
-    <section id="education">
-      <h2 class="section-title">Education</h2>
-      <div class="education-card">
-        <h3>Bachelor of Engineering in Computer Science</h3>
-        <div class="education-details">
-          <p><strong>Sri Sai Ram Institute of Technology</strong>, Chennai</p>
-          <p>2021 – 2025</p>
-          <span class="cgpa">CGPA: 8.09 / 10.0</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- Activities Section -->
-    <section id="activities">
-      <h2 class="section-title">Activities & Interests</h2>
-      <div class="activities-grid">
-        <div class="activity-card">
-          <h3>🎤 IEEE Member</h3>
-          <p>Created and voiced tech content for official IEEE Instagram page, engaging student community</p>
-        </div>
-        <div class="activity-card">
-          <h3>👨‍🏫 Tech Speaker</h3>
-          <p>Delivered technical lectures and workshops for college students on data science and ML topics</p>
-        </div>
-        <div class="activity-card">
-          <h3>💻 Hackathon Enthusiast</h3>
-          <p>Participated in multiple hackathons, winning prizes and gaining hands-on experience in collaborative problem-solving</p>
-        </div>
-        <div class="activity-card">
-          <h3>🏏 Sports Enthusiast</h3>
-          <p>Avid follower of Cricket and UFC</p>
-        </div>
+        <dl id="skills">
+          <div>
+            <dt>Data &amp; analysis</dt>
+            <dd>Python, SQL, pandas, NumPy, Plotly, Streamlit</dd>
+          </div>
+          <div>
+            <dt>Machine learning</dt>
+            <dd>scikit-learn, PyTorch, XGBoost, BERTopic, LangGraph</dd>
+          </div>
+          <div>
+            <dt>Engineering</dt>
+            <dd>FastAPI, Spring Boot, Angular, PostgreSQL, AWS, GitHub Actions</dd>
+          </div>
+        </dl>
       </div>
     </section>
   </main>
 
-  <!-- Footer -->
-  <footer>
-    <p>© 2025 Rajadurai S | Built with passion for data and design</p>
+  <footer class="wrap" id="contact">
+    <a href="mailto:rajadurai3491@gmail.com">rajadurai3491@gmail.com</a>
+    <a href="tel:+918825652165">+91 88256 52165</a>
+    <a href="#top">Back to top
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V3M5 10l7-7 7 7"/></svg>
+    </a>
   </footer>
 
-  <script>
-    // Mobile menu toggle
-    const menuToggle = document.getElementById('menuToggle');
-    const navMenu = document.getElementById('navMenu');
-    
-    menuToggle.addEventListener('click', () => {
-      menuToggle.classList.toggle('active');
-      navMenu.classList.toggle('active');
-    });
-
-    // Close menu when clicking on a link
-    const navLinks = navMenu.querySelectorAll('a');
-    navLinks.forEach(link => {
-      link.addEventListener('click', () => {
-        menuToggle.classList.remove('active');
-        navMenu.classList.remove('active');
-      });
-    });
-
-    // Close menu when clicking outside
-    document.addEventListener('click', (e) => {
-      if (!menuToggle.contains(e.target) && !navMenu.contains(e.target)) {
-        menuToggle.classList.remove('active');
-        navMenu.classList.remove('active');
-      }
-    });
-  </script>
-
+  <dialog id="project-dialog" aria-labelledby="dialog-title">
+    <div class="project-sheet">
+      <div class="sheet-heading">
+        <h2 id="dialog-title"></h2>
+        <form method="dialog">
+          <button class="close" aria-label="Close overview" autofocus>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M5 19 19 5"/></svg>
+          </button>
+        </form>
+      </div>
+      <div class="sheet-content" tabindex="0"></div>
+      <div class="links"></div>
+    </div>
+  </dialog>
+  <script src="projects.js"></script>
 </body>
 </html>

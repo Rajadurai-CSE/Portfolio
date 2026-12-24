@@ -1,0 +1,13 @@
+Devicon (MIT, see devicon-LICENSE.txt)
+https://github.com/devicons/devicon/tree/master/icons
+Angular, AWS, FastAPI, GitHub Actions, Hugging Face, Matplotlib, MySQL,
+NumPy, pandas, Plotly, PostgreSQL, Python, PyTorch, scikit-learn, Spring, Streamlit
+
+Lobe Icons (MIT, see lobe-icons-LICENSE.txt)
+https://github.com/lobehub/lobe-icons/tree/master/packages/static-svg/icons
+LangChain, LangGraph
+
+Seaborn (PNG export of the project's logo)
+https://seaborn.pydata.org/_static/logo-mark-lightbg.svg
+
+All trademarks belong to their respective owners.
